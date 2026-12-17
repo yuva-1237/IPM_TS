@@ -1,0 +1,1 @@
+# Controlled local document storage root. Uploaded files are stored under hashed storage keys and never served publicly.
